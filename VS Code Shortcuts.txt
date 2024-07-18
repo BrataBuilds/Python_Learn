@@ -1,0 +1,50 @@
+TODO : write down all the useful shortcuts in vs code
+
+
+To select text word by word use :shift + ctrl + right or left arrow key
+
+This is a sample text.
+
+To select text line by line : ctrl + shift + down arrow key or use the Ctrl + L
+
+This is sample line 1.
+This is sample line 2.
+This is sample line 3.
+This is sample line 4.
+This is sample line 5.
+This is sample line 6.
+This is sample line 7.
+This is sample line 8.
+
+To use multiple cursors on the same word : Ctrl + D, use down or up arrow keys to navigate
+
+You can write multiple lines at the same time.
+You can write multiple lines at the same time.
+You can write multiple lines at the same time.
+You can write multiple lines at the same time.
+
+Alternatively you can use alt + your mouse to place cursors wherever you want to.
+
+To move a line up or down : Use alt + up?down arrow keys
+
+This is sample line 1.
+This is sample line 2.
+This is sample line 6.
+This is sample line 3.
+This is sample line 4.
+This is sample line 5.
+
+To copy the same line and print it multiple times ; use alt + shift + up/down arrow keys
+
+You can write multiple lines at the same time.
+You can write multiple lines at the same time.
+You can write multiple lines at the same time.
+You can write multiple lines at the same time.
+
+To comment something out : ctrl + / (You can select multiple lines at the same time and use this command)
+
+Terminal :
+To open or close up a terminal : Use CTRL + `
+Note : You can assign different colours and names to you 
+
+To navigate within the text of the terminal use CTRl + ←/→ keys

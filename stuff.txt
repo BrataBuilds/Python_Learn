@@ -1,0 +1,12 @@
+/*
+Todo tree
+*/
+"todo-tree.general.tags":[
+    "TODO", Make it blue bg, white fg
+    "FIXEME", make it red bg,
+    "FIX", make it green bg,
+    "WARNING", make it yellow bg, 
+
+],
+"todo-tree.tree.autoRefresh":true,
+"todo"
