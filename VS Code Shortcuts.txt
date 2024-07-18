@@ -1,5 +1,8 @@
-TODO : write down all the useful shortcuts in vs code
-
+TODO : Write what to do here
+FIXME: Add anything that needs urgent FIX
+FIX: Add the solution to the problems
+WARNING: If anything can break or doesn't work properly
+README: Insert readmes or documentation files hee
 
 To select text word by word use :shift + ctrl + right or left arrow key
 
