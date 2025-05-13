@@ -1,0 +1,3 @@
+This the first line of the file you are trying to read.
+This is the second line of the file.
+The third line contains a JUMPSCARE.
