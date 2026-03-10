@@ -1,2 +1,4 @@
 .venv/
 .vscode/
+main.py
+uv.lock
