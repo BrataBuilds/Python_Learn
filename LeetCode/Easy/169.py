@@ -12,5 +12,15 @@ class Solution:
         return 0
     # Followup using linear time and O(1) space
     def majorityElement(self, nums: list[int]) -> int:
+        res = nums[0]
+        count = 0
+        for i in range(1,len(nums)):
+            if res==nums[i]:
+                count+=1
+            elif res!=nums[i] and count ==0:
+                res = nums[i]
+            elif res!=nums[i]:
+                count -= 1
+        return res
 
 print(Solution().majorityElement([2,2,1,1,1,2,2]))
