@@ -10,11 +10,21 @@ b. Selecting a random element (Reduces the probability of bad pivot)
 4. Base case: If the array has only 1 element, then return the arr 
 
 """
+from random import randint
+
 # a. Using lomuto partition
 def swap(arr, i, j):
-    temp = arr[i]
-    arr[i] = arr[j]
-    arr[j] = temp
+    arr[i], arr[j] = arr[j], arr[i]
+    
+def isSorted(arr):
+    isSorted = False
+    for i in range(0, len(arr)-1):
+        isSorted = False
+        if arr[i] <= arr[i+1]:
+            isSorted = True
+        else:
+            break
+    return isSorted
 class Loumuto_Partiton:
     """Select the last element of the array, 
     if an element is smaller than pivot, move it to the left,
@@ -42,24 +52,49 @@ class Loumuto_Partiton:
             self.quick_sort(arr, low, pivot-1)
             self.quick_sort(arr, pivot+1, high)
 class RandomPartition:
+    """
+    Pick a random element to be the pivot element 
+    """
+    
     def partition(self, arr, low, high):
-        pass
+        # Using hoare's partition
+        # Randomly chose the pivot between high and low (all inclusive)
+        pivot_index = randint(low,high)
+        pivot = arr[pivot_index]
+        
+        # Swap the random element with the first element
+        swap(arr, low, pivot_index)
+        
+        # Two pointer approach
+        i = low
+        j = high
+        while True:
+            # Find an element greater than or equal to pivot in the left half
+            while (arr[i] < pivot):
+                i+=1
+            # Find an element less than or equal to pivot in the right half
+            while (arr[j] > pivot):
+                j-=1
+            # If the pointers cross each other return high
+            if i>=j:
+                return j
+            swap(arr, i, j)
+            i+=1
+            j-=1
     def quick_sort(self, arr: list[int], low:int, high:int):
-        pass
-
         
-        
-        
+        if low < high:
+            pivot_i = self.partition(arr, low, high)
+            self.quick_sort(arr, low, pivot_i)
+            self.quick_sort(arr, pivot_i+1, high)
+            
 if __name__=="__main__":
     arr = [9,10,6,8,1,5,2,3,8]
     n = len(arr)
     Loumuto_Partiton().quick_sort(arr, 0, n-1)
-    isSorted = False
-    for i in range(0, len(arr)-1):
-        isSorted = False
-        if arr[i] <= arr[i+1]:
-            isSorted = True
-        else:
-            break
-    print(arr)
-    print(isSorted)
+    print("Last element as pivot",arr, isSorted(arr))
+    arr = [9,10,6,1,6,5,5,2,3,8]
+    n = len(arr)
+    RandomPartition().quick_sort(arr, 0, n-1)
+    print("Random element as pivot",arr, isSorted(arr))
+    
