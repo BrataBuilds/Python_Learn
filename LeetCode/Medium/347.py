@@ -5,7 +5,7 @@ from collections import Counter
 class Solution:
     def topKFrequent(self, nums: list[int], k: int) -> list[int]:
         freqs = [[] for i in range(len(nums) + 1)]
-        counts = Counter(nums).most_common()
+        counts = Counter(nums)
         for num, count in counts.items():
             freqs[count].append(num)
         print(freqs)
