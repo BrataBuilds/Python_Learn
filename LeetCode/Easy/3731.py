@@ -7,6 +7,12 @@ The smallest and largest integers of the original range are still present in num
 Return a sorted list of all the missing integers in this range. If no integers are missing, return an empty list."""
 class Solution:
     def findMissingElements(self, nums: list[int]) -> list[int]:
+        mn = min(nums)
+        mx = max(nums)
+        st = set(nums)
+        return [x for x in range(mn, mx+1) if x not in st]
+        
+    def findMissingElements_bf(self, nums: list[int]) -> list[int]:
         mi = min(nums)
         ma = max(nums)
         res = []
