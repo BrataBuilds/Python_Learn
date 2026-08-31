@@ -4,7 +4,6 @@
 
 Given a string s, return the sum of beauty of all of its substrings."""
 from collections import Counter
-from functools import reduce
 
 class Solution:
     # Slightly optimised
