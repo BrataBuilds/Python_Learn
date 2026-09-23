@@ -15,6 +15,7 @@ Generally fewer comparisons than bubble sort
 """
 def insertionSort(arr: list[int])->list[int]:
     for i in range(1, len(arr)):
+        print(arr)
         temp = arr[i]
         j = i - 1
         """Move to the back of the array, until j hits 0 or 
@@ -27,4 +28,4 @@ def insertionSort(arr: list[int])->list[int]:
         arr[j+1] = temp
     return arr
         
-print(insertionSort([2,1,4,61,2]))
+print(insertionSort([4,3,2,1,61,2]))

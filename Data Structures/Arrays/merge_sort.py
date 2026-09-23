@@ -6,6 +6,10 @@ Based on the divide and conquer algorithm.
 2. Merge the subarrays such that the smaller values appear on the left and larger values on the right
 3. Repeat until the whole array is re-assembled
 Also requires recursion
+Stable sort: Preserves the relative order of identical elements 
+Requires additional O(n) space for temporary arrays.
+More time is spent on conquer step
+Less time is spent on divide step
 """
 class Solution:
     def sortArray(self, nums: list[int]) -> list[int]:

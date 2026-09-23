@@ -1,13 +1,17 @@
 """Quick sort implementation in Python
 It is a part of a divide and conquer algorithm with an average time complexity of O(nlogn) however it is not stable and can give 
 a complexity of O(n^2) instead when the array is already sorted or if one of the sub arrays contains no elements
-1. Begin by chosing a pviot element, it can be anything from either being the first element, last element or the middle element 
+1. Begin by choosing a pivot element, it can be anything from either being the first element, last element or the middle element 
 We will have two implementations :
 a. Selecting the last element (Lomuto Partition)
 b. Selecting a random element (Reduces the probability of bad pivot)
 2. Partition the array such that all the elements to the left of the pivot are smaller, and on the right of the pivot are larger
 3. Recursively call the function for the left half and the right half of the array
-4. Base case: If the array has only 1 element, then return the arr 
+4. Base case: If the array has only 1 element, then return the arr or if low not < high, stop the sorting
+Space complexity: It is an in-place sort, only requires extra log(n) stack space
+Time complexity: Average case; O(nlogn) and worst case is O(n^2).
+Stability: Unstable sort, doesn't preserve the relative order of identical elements
+More time is 
 
 """
 from random import randint
