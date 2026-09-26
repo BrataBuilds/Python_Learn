@@ -12,7 +12,12 @@ The main purpose for this repo originally was to document all of my knowledge an
 This repo a jupyter notebook includes almost all if not all important topics and knowledge required to form a beginner-intermediate level proficiency in python. I guess the only way someone can achieve "advance-level" knowledge is to simply know more about different externals libraries and have a deep understanding about the inner workings of how everything works, however this repo doesn't concern itself with that. 
 
 # Installation and Setup
-Go to [INSTALL.md](INSTALL.md) for more details.
+1. Install Python.
+2. Setup Python and Jupyter Notebooks to work with VS Code.
+3. Install and verify if pip is working then install the ipykernel package.
+4. Setup uv (optional)
+5. Setup a virtual environment.
+6. Good to go!
 
 ## Inside you will find :
 - revision.ipynb : The one jupyter notebook to rule them all. 
@@ -26,4 +31,4 @@ Go to [INSTALL.md](INSTALL.md) for more details.
 4. [Geeks for Geeks Python Tutorial](https://www.geeksforgeeks.org/python/python-programming-language-tutorial/?_gl=1*f3dxvo*_up*MQ..*_gs*MQ..)
 5. [Geeks for Geeks Logic Building problems](https://www.geeksforgeeks.org/dsa/logic-building-problems/)
 6. [Hackerrank for Practicing](https://www.hackerrank.com/domains/python)
-7. 
+7. [NeetCode 250](https://neetcode.io/practice/practice/neetcode250)
